@@ -106,12 +106,12 @@ CREATE TABLE return_status
 ```
 Ghi nhận các sách được trả lại.
 
-```
+
 
 
 ### 2. Thao tác CRUD (Create, Read, Update, Delete)
 
-**Task 1: Tạo bản ghi Sách mới**
+**Task 1: Tạo bản ghi Sách mới** 
 
 Chèn một cuốn sách mới vào bảng `books`:
 
